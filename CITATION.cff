@@ -5,4 +5,6 @@ type: software
 authors:
   - family-names: Gupta
     given-names: Aryan
+    orcid: "https://orcid.org/0009-0001-8179-5145"
 version: 1.0.0
+license: MIT

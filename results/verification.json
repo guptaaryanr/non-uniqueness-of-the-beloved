@@ -1,0 +1,53 @@
+{
+  "test_count": 18,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "test_runner": "unittest.TextTestRunner",
+  "interval_comparisons": [
+    {
+      "model": "Independent",
+      "event": "at_least_1_false",
+      "exact_probability": 0.06128817040881633,
+      "mc_probability": 0.061196,
+      "wilson_level": 0.95,
+      "ci_low": 0.0605349921178002,
+      "ci_high": 0.061863750420382856,
+      "exact_in_interval": true
+    },
+    {
+      "model": "Independent",
+      "event": "at_least_2_false",
+      "exact_probability": 0.001603691562383252,
+      "mc_probability": 0.001604,
+      "wilson_level": 0.95,
+      "ci_low": 0.0014968417162271555,
+      "ci_high": 0.001718816495777027,
+      "exact_in_interval": true
+    },
+    {
+      "model": "Shared motifs",
+      "event": "at_least_1_false",
+      "exact_probability": 0.04661629575887353,
+      "mc_probability": 0.04634,
+      "wilson_level": 0.95,
+      "ci_low": 0.04576078678759593,
+      "ci_high": 0.046926184023682274,
+      "exact_in_interval": true
+    },
+    {
+      "model": "Shared motifs",
+      "event": "at_least_2_false",
+      "exact_probability": 0.008491097358634405,
+      "mc_probability": 0.008634,
+      "wilson_level": 0.95,
+      "ci_low": 0.008381308086741835,
+      "ci_high": 0.008894242104270226,
+      "exact_in_interval": true
+    }
+  ],
+  "all_exact_probabilities_in_95pct_wilson_intervals": true,
+  "monte_carlo_episodes_total": 1000000,
+  "asymptotic_population_rule": "floor(lambda * (25/8)**k), using exact Fraction arithmetic"
+}

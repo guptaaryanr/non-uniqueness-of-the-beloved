@@ -1,0 +1,23 @@
+test_boundaries (test_models.AnalyticalTests.test_boundaries) ... ok
+test_fixed_marginal_convex_order_consequences (test_models.AnalyticalTests.test_fixed_marginal_convex_order_consequences) ... ok
+test_independent_noisy_budget (test_models.AnalyticalTests.test_independent_noisy_budget) ... ok
+test_invalid_inputs (test_models.AnalyticalTests.test_invalid_inputs) ... ok
+test_large_population_tail_and_numeric_stability (test_models.AnalyticalTests.test_large_population_tail_and_numeric_stability) ... ok
+test_moments_match_full_pmf (test_models.AnalyticalTests.test_moments_match_full_pmf) ... ok
+test_noiseless_limit (test_models.AnalyticalTests.test_noiseless_limit) ... ok
+test_noisy_calibration_identity (test_models.AnalyticalTests.test_noisy_calibration_identity) ... ok
+test_pooled_gibbs_form (test_models.AnalyticalTests.test_pooled_gibbs_form) ... ok
+test_reference_values (test_models.AnalyticalTests.test_reference_values) ... ok
+test_sharp_bound_construction (test_models.AnalyticalTests.test_sharp_bound_construction) ... ok
+test_two_claim_tail_is_not_monotone_in_dependence (test_models.AnalyticalTests.test_two_claim_tail_is_not_monotone_in_dependence) ... ok
+test_noisy_bayes_against_full_enumeration (test_models.ExactEnumerationTests.test_noisy_bayes_against_full_enumeration) ... ok
+test_partial_pooling_against_enumeration (test_models.ExactEnumerationTests.test_partial_pooling_against_enumeration) ... ok
+test_shared_pmf_against_matrix_enumeration (test_models.ExactEnumerationTests.test_shared_pmf_against_matrix_enumeration) ... ok
+test_shared_private_posteriors_and_pooled_symmetry (test_models.ExactEnumerationTests.test_shared_private_posteriors_and_pooled_symmetry) ... ok
+test_direct_simulation_matches_exact_and_is_reproducible (test_models.MonteCarloTests.test_direct_simulation_matches_exact_and_is_reproducible) ... ok
+test_wilson_interval (test_models.MonteCarloTests.test_wilson_interval) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.132s
+
+OK

@@ -1,0 +1,26 @@
+{
+  "run_utc": "2026-12-08T21:33:01.861372+00:00",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "rng": "numpy.random.Generator(PCG64)",
+  "base_seeds": [
+    1729,
+    2718,
+    31415,
+    57721,
+    65537
+  ],
+  "second_model_seed_offset": 1000003,
+  "trials_per_seed": 100000,
+  "cue_simulation_batch_size": 20000,
+  "test_count": 18,
+  "tests_successful": true,
+  "source_sha256": {
+    "src/beloved.py": "c7760f4a75ee673215a76ddfb246c29c257593ca27877f403f8daa017b51c229",
+    "scripts/run_experiments.py": "c0b5106a6ad8b3c7309d4e1e08dc9a3624b8cc45df5a3480c448f8824d5ee5f3",
+    "tests/test_models.py": "8f3d277ce50d6a248d962ed3c7c557c940b748384c9ba3c5acc0018735f2fa64"
+  }
+}
